@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Politique de confidentialit&eacute; &ndash; Al-Quran Al-Kareem</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--green:#1B5E20;--green-light:#E8F5E9;--gold:#C9A84C;--bg:#FAFDF7;--text:#1A1A1A;--muted:#5F6368;--card:#FFFFFF;--border:#E0E0E0}
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+    .banner{background:linear-gradient(135deg,#1B5E20 0%,#2E7D32 50%,#388E3C 100%);color:#fff;text-align:center;padding:48px 24px 40px}
+    .banner h1{font-size:2rem;font-weight:700;margin-bottom:8px}
+    .banner .ar{font-family:'Amiri',serif;font-size:1.6rem;color:var(--gold);margin-bottom:6px}
+    .banner p{opacity:.85;font-size:.95rem}
+    .lang-switch{display:flex;justify-content:center;gap:8px;margin-top:18px;flex-wrap:wrap}
+    .lang-switch button{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);color:#fff;padding:6px 16px;border-radius:20px;cursor:pointer;font-size:.85rem;transition:.2s}
+    .lang-switch button:hover,.lang-switch button.active{background:rgba(255,255,255,.3);border-color:#fff}
+    .container{max-width:800px;margin:0 auto;padding:32px 20px 64px}
+    .section{display:none}.section.active{display:block}
+    h2{color:var(--green);font-size:1.35rem;margin:28px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--green-light)}
+    h3{color:var(--green);font-size:1.05rem;margin:18px 0 8px}
+    p,li{font-size:.95rem;color:#333;margin-bottom:8px}
+    ul{padding-left:24px}
+    li{margin-bottom:6px}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px;margin:16px 0}
+    .highlight{background:var(--green-light);border-left:4px solid var(--green);padding:14px 18px;border-radius:0 8px 8px 0;margin:16px 0;font-size:.92rem}
+    .footer{text-align:center;padding:32px 20px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--border)}
+    .footer a{color:var(--green)}
+    .rtl{direction:rtl;text-align:right;font-family:'Amiri','Inter',serif}
+    .rtl ul{padding-right:24px;padding-left:0}
+    @media(max-width:600px){.banner h1{font-size:1.5rem}.banner .ar{font-size:1.3rem}}
+  </style>
+</head>
+<body>
+
+<div class="banner">
+  <div class="ar">القرآن الكريم</div>
+  <h1>Politique de confidentialit&eacute;</h1>
+  <p>Derni&egrave;re mise &agrave; jour : 17 avril 2026</p>
+  <div class="lang-switch">
+    <button class="active" onclick="show('fr')">Fran&ccedil;ais</button>
+    <button onclick="show('en')">English</button>
+    <button onclick="show('ar')">العربية</button>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- ======================== FRENCH ======================== -->
+  <div id="fr" class="section active">
+    <h2>1. Introduction</h2>
+    <p>HSR Consulting (&laquo;&nbsp;nous&nbsp;&raquo;) d&eacute;veloppe et publie l'application <strong>Al-Quran Al-Kareem</strong> (ci-apr&egrave;s &laquo;&nbsp;l'Application&nbsp;&raquo;). La protection de votre vie priv&eacute;e est une priorit&eacute; absolue. Cette politique explique quelles donn&eacute;es sont collect&eacute;es, comment elles sont utilis&eacute;es et quels sont vos droits.</p>
+
+    <h2>2. Donn&eacute;es collect&eacute;es</h2>
+
+    <h3>2.1 Donn&eacute;es de localisation</h3>
+    <p>L'Application peut demander l'acc&egrave;s &agrave; votre position g&eacute;ographique <strong>uniquement</strong> pour calculer les horaires de pri&egrave;re et d&eacute;terminer la direction de la Qibla. Cette donn&eacute;e est trait&eacute;e localement sur votre appareil et <strong>n'est jamais transmise</strong> &agrave; un serveur externe. Vous pouvez &eacute;galement saisir votre ville manuellement.</p>
+
+    <h3>2.2 Donn&eacute;es audio (microphone)</h3>
+    <p>La fonctionnalit&eacute; de r&eacute;citation coranique peut acc&eacute;der au microphone pour la reconnaissance vocale. L'audio est trait&eacute; localement et <strong>n'est ni enregistr&eacute; ni envoy&eacute;</strong> vers un serveur.</p>
+
+    <h3>2.3 Stockage local</h3>
+    <p>L'Application stocke localement vos pr&eacute;f&eacute;rences (th&egrave;me, langue, signets, progression de lecture) dans une base de donn&eacute;es locale (Room) et DataStore. Ces donn&eacute;es restent exclusivement sur votre appareil.</p>
+
+    <h3>2.4 Donn&eacute;es r&eacute;seau</h3>
+    <p>L'Application se connecte &agrave; l'API <strong>alquran.cloud</strong> pour t&eacute;l&eacute;charger le texte coranique et les fichiers audio de r&eacute;citation. Aucune donn&eacute;e personnelle n'est envoy&eacute;e lors de ces requ&ecirc;tes.</p>
+
+    <div class="highlight">
+      <strong>Ce que nous ne collectons PAS :</strong><br>
+      &bull; Pas de publicit&eacute;s &bull; Pas de traqueurs &bull; Pas d'analytics (Firebase, etc.) &bull; Pas de comptes utilisateur &bull; Pas de donn&eacute;es personnelles identifiables &bull; Pas de partage avec des tiers
+    </div>
+
+    <h2>3. Permissions utilis&eacute;es</h2>
+    <div class="card">
+      <ul>
+        <li><strong>INTERNET / ACCESS_NETWORK_STATE</strong> &ndash; T&eacute;l&eacute;chargement du Coran et des r&eacute;citations audio</li>
+        <li><strong>ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION</strong> &ndash; Horaires de pri&egrave;re et direction Qibla (optionnel)</li>
+        <li><strong>RECORD_AUDIO</strong> &ndash; Fonctionnalit&eacute; de r&eacute;citation (optionnel)</li>
+        <li><strong>FOREGROUND_SERVICE</strong> &ndash; Lecture audio en arri&egrave;re-plan</li>
+        <li><strong>POST_NOTIFICATIONS</strong> &ndash; Rappels de pri&egrave;re (optionnel)</li>
+        <li><strong>SCHEDULE_EXACT_ALARM</strong> &ndash; Alarmes de pri&egrave;re pr&eacute;cises</li>
+        <li><strong>RECEIVE_BOOT_COMPLETED</strong> &ndash; Reprogrammer les alarmes apr&egrave;s red&eacute;marrage</li>
+        <li><strong>WAKE_LOCK</strong> &ndash; Maintenir l'&eacute;cran pendant la lecture</li>
+      </ul>
+    </div>
+
+    <h2>4. Partage de donn&eacute;es</h2>
+    <p>Nous ne partageons, ne vendons et ne transmettons <strong>aucune donn&eacute;e personnelle</strong> &agrave; des tiers. L'Application ne contient aucun SDK publicitaire ni outil d'analyse tiers.</p>
+
+    <h2>5. S&eacute;curit&eacute; des donn&eacute;es</h2>
+    <p>Toutes les donn&eacute;es sont stock&eacute;es localement sur votre appareil et prot&eacute;g&eacute;es par les m&eacute;canismes de s&eacute;curit&eacute; d'Android (sandboxing, chiffrement du stockage).</p>
+
+    <h2>6. Droits des utilisateurs</h2>
+    <p>Conform&eacute;ment au RGPD et aux r&eacute;glementations applicables, vous pouvez :</p>
+    <ul>
+      <li>R&eacute;voquer les permissions (localisation, microphone, notifications) &agrave; tout moment dans les param&egrave;tres Android</li>
+      <li>Supprimer toutes les donn&eacute;es locales en d&eacute;sinstallant l'application ou en vidant ses donn&eacute;es</li>
+    </ul>
+
+    <h2>7. Enfants</h2>
+    <p>L'Application ne collecte aucune donn&eacute;e personnelle et peut &ecirc;tre utilis&eacute;e par des personnes de tout &acirc;ge en toute s&eacute;curit&eacute;.</p>
+
+    <h2>8. Modifications</h2>
+    <p>Toute modification de cette politique sera publi&eacute;e sur cette page avec une date de mise &agrave; jour.</p>
+
+    <h2>9. Contact</h2>
+    <div class="card">
+      <p><strong>HSR Consulting</strong><br>
+      Email : <a href="mailto:hsr.consultin.pro@gmail.com">hsr.consultin.pro@gmail.com</a><br>
+      GitHub : <a href="https://github.com/hsrConsulting" target="_blank">github.com/hsrConsulting</a></p>
+    </div>
+  </div>
+
+  <!-- ======================== ENGLISH ======================== -->
+  <div id="en" class="section">
+    <h2>1. Introduction</h2>
+    <p>HSR Consulting ("we") develops and publishes the <strong>Al-Quran Al-Kareem</strong> application (the "App"). Protecting your privacy is our top priority. This policy explains what data is collected, how it is used, and what your rights are.</p>
+
+    <h2>2. Data Collected</h2>
+
+    <h3>2.1 Location Data</h3>
+    <p>The App may request access to your location <strong>solely</strong> to calculate prayer times and determine the Qibla direction. This data is processed locally on your device and is <strong>never transmitted</strong> to an external server. You can also enter your city manually.</p>
+
+    <h3>2.2 Audio Data (Microphone)</h3>
+    <p>The Quran recitation feature may access the microphone for voice recognition. Audio is processed locally and is <strong>neither recorded nor sent</strong> to any server.</p>
+
+    <h3>2.3 Local Storage</h3>
+    <p>The App stores your preferences locally (theme, language, bookmarks, reading progress) in a local database (Room) and DataStore. This data remains exclusively on your device.</p>
+
+    <h3>2.4 Network Data</h3>
+    <p>The App connects to the <strong>alquran.cloud</strong> API to download Quranic text and audio recitation files. No personal data is sent during these requests.</p>
+
+    <div class="highlight">
+      <strong>What we do NOT collect:</strong><br>
+      &bull; No advertisements &bull; No trackers &bull; No analytics (Firebase, etc.) &bull; No user accounts &bull; No personally identifiable data &bull; No third-party data sharing
+    </div>
+
+    <h2>3. Permissions Used</h2>
+    <div class="card">
+      <ul>
+        <li><strong>INTERNET / ACCESS_NETWORK_STATE</strong> &ndash; Download Quran text and audio recitations</li>
+        <li><strong>ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION</strong> &ndash; Prayer times and Qibla direction (optional)</li>
+        <li><strong>RECORD_AUDIO</strong> &ndash; Recitation feature (optional)</li>
+        <li><strong>FOREGROUND_SERVICE</strong> &ndash; Background audio playback</li>
+        <li><strong>POST_NOTIFICATIONS</strong> &ndash; Prayer reminders (optional)</li>
+        <li><strong>SCHEDULE_EXACT_ALARM</strong> &ndash; Precise prayer alarms</li>
+        <li><strong>RECEIVE_BOOT_COMPLETED</strong> &ndash; Reschedule alarms after reboot</li>
+        <li><strong>WAKE_LOCK</strong> &ndash; Keep screen on during reading</li>
+      </ul>
+    </div>
+
+    <h2>4. Data Sharing</h2>
+    <p>We do not share, sell, or transmit <strong>any personal data</strong> to third parties. The App contains no advertising SDK and no third-party analytics tools.</p>
+
+    <h2>5. Data Security</h2>
+    <p>All data is stored locally on your device and protected by Android's security mechanisms (sandboxing, storage encryption).</p>
+
+    <h2>6. User Rights</h2>
+    <p>In accordance with GDPR and applicable regulations, you can:</p>
+    <ul>
+      <li>Revoke permissions (location, microphone, notifications) at any time in Android settings</li>
+      <li>Delete all local data by uninstalling the app or clearing its data</li>
+    </ul>
+
+    <h2>7. Children</h2>
+    <p>The App does not collect any personal data and can be safely used by people of all ages.</p>
+
+    <h2>8. Changes</h2>
+    <p>Any changes to this policy will be published on this page with an updated date.</p>
+
+    <h2>9. Contact</h2>
+    <div class="card">
+      <p><strong>HSR Consulting</strong><br>
+      Email: <a href="mailto:hsr.consultin.pro@gmail.com">hsr.consultin.pro@gmail.com</a><br>
+      GitHub: <a href="https://github.com/hsrConsulting" target="_blank">github.com/hsrConsulting</a></p>
+    </div>
+  </div>
+
+  <!-- ======================== ARABIC ======================== -->
+  <div id="ar" class="section rtl">
+    <h2>1. المقدمة</h2>
+    <p>تقوم شركة HSR Consulting (&laquo;نحن&raquo;) بتطوير ونشر تطبيق <strong>القرآن الكريم</strong> (المشار إليه بـ&laquo;التطبيق&raquo;). حماية خصوصيتك هي أولويتنا القصوى. توضح هذه السياسة البيانات التي يتم جمعها وكيفية استخدامها وما هي حقوقك.</p>
+
+    <h2>2. البيانات المجمّعة</h2>
+
+    <h3>2.1 بيانات الموقع</h3>
+    <p>قد يطلب التطبيق الوصول إلى موقعك الجغرافي <strong>فقط</strong> لحساب مواقيت الصلاة وتحديد اتجاه القبلة. تُعالج هذه البيانات محليًا على جهازك و<strong>لا يتم إرسالها أبدًا</strong> إلى أي خادم خارجي. يمكنك أيضًا إدخال مدينتك يدويًا.</p>
+
+    <h3>2.2 البيانات الصوتية (الميكروفون)</h3>
+    <p>قد تصل ميزة تلاوة القرآن إلى الميكروفون للتعرف على الصوت. تتم معالجة الصوت محليًا و<strong>لا يتم تسجيله أو إرساله</strong> إلى أي خادم.</p>
+
+    <h3>2.3 التخزين المحلي</h3>
+    <p>يخزّن التطبيق تفضيلاتك محليًا (المظهر، اللغة، الإشارات المرجعية، تقدم القراءة) في قاعدة بيانات محلية. تبقى هذه البيانات حصريًا على جهازك.</p>
+
+    <h3>2.4 بيانات الشبكة</h3>
+    <p>يتصل التطبيق بواجهة برمجة <strong>alquran.cloud</strong> لتحميل نص القرآن وملفات التلاوة الصوتية. لا يتم إرسال أي بيانات شخصية خلال هذه الطلبات.</p>
+
+    <div class="highlight">
+      <strong>ما لا نجمعه:</strong><br>
+      &bull; لا إعلانات &bull; لا أدوات تتبع &bull; لا تحليلات (Firebase، إلخ) &bull; لا حسابات مستخدمين &bull; لا بيانات شخصية قابلة للتعريف &bull; لا مشاركة مع أطراف ثالثة
+    </div>
+
+    <h2>3. الأذونات المستخدمة</h2>
+    <div class="card">
+      <ul>
+        <li><strong>INTERNET / ACCESS_NETWORK_STATE</strong> &ndash; تحميل نص القرآن والتلاوات الصوتية</li>
+        <li><strong>ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION</strong> &ndash; مواقيت الصلاة واتجاه القبلة (اختياري)</li>
+        <li><strong>RECORD_AUDIO</strong> &ndash; ميزة التلاوة (اختياري)</li>
+        <li><strong>FOREGROUND_SERVICE</strong> &ndash; تشغيل الصوت في الخلفية</li>
+        <li><strong>POST_NOTIFICATIONS</strong> &ndash; تذكيرات الصلاة (اختياري)</li>
+        <li><strong>SCHEDULE_EXACT_ALARM</strong> &ndash; تنبيهات صلاة دقيقة</li>
+        <li><strong>RECEIVE_BOOT_COMPLETED</strong> &ndash; إعادة جدولة التنبيهات بعد إعادة التشغيل</li>
+        <li><strong>WAKE_LOCK</strong> &ndash; إبقاء الشاشة مضاءة أثناء القراءة</li>
+      </ul>
+    </div>
+
+    <h2>4. مشاركة البيانات</h2>
+    <p>لا نشارك أو نبيع أو ننقل <strong>أي بيانات شخصية</strong> إلى أطراف ثالثة. لا يحتوي التطبيق على أي حزمة إعلانية أو أدوات تحليل خارجية.</p>
+
+    <h2>5. أمان البيانات</h2>
+    <p>يتم تخزين جميع البيانات محليًا على جهازك ومحمية بآليات أمان Android (العزل، تشفير التخزين).</p>
+
+    <h2>6. حقوق المستخدم</h2>
+    <p>وفقًا للائحة العامة لحماية البيانات (GDPR) واللوائح المعمول بها، يمكنك:</p>
+    <ul>
+      <li>إلغاء الأذونات (الموقع، الميكروفون، الإشعارات) في أي وقت من إعدادات Android</li>
+      <li>حذف جميع البيانات المحلية بإلغاء تثبيت التطبيق أو مسح بياناته</li>
+    </ul>
+
+    <h2>7. الأطفال</h2>
+    <p>لا يجمع التطبيق أي بيانات شخصية ويمكن استخدامه بأمان من قبل جميع الأعمار.</p>
+
+    <h2>8. التعديلات</h2>
+    <p>سيتم نشر أي تعديل على هذه السياسة في هذه الصفحة مع تاريخ التحديث.</p>
+
+    <h2>9. الاتصال</h2>
+    <div class="card">
+      <p><strong>HSR Consulting</strong><br>
+      البريد الإلكتروني: <a href="mailto:hsr.consultin.pro@gmail.com">hsr.consultin.pro@gmail.com</a><br>
+      GitHub: <a href="https://github.com/hsrConsulting" target="_blank">github.com/hsrConsulting</a></p>
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">
+  &copy; 2026 HSR Consulting &mdash; <a href="mailto:hsr.consultin.pro@gmail.com">hsr.consultin.pro@gmail.com</a>
+</div>
+
+<script>
+  function show(lang) {
+    document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+    document.getElementById(lang).classList.add('active');
+    document.querySelectorAll('.lang-switch button').forEach(b => b.classList.remove('active'));
+    event.target.classList.add('active');
+  }
+</script>
+</body>
+</html>
